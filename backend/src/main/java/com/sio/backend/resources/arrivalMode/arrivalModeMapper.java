@@ -27,7 +27,7 @@ public class arrivalModeMapper {
 
     
     /**
-     * Converte un DTO dato come parametro in un'Entity
+     * Converte un {@link ArrivalModeDTO} nella rispettiva {@link ArrivalMode}
      * @param dto --> il DTO inviato dal frontend
      * @return entity --> un entity da salvare nel DB
      */
