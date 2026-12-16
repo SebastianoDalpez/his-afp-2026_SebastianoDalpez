@@ -23,11 +23,18 @@ export class Sidebar {
       icon: 'pi pi-user',
       route: '/dashboard',
     },
+
     {
       label: 'Accettazione Paziente',
       icon: 'pi pi-user-plus',
       route: '/accettazione',
     },
+    {
+      label: 'Lista pazienti',
+      icon: 'pi pi-user',
+      route: '/listaPazienti',
+    },
+
     {
       label: 'Stato Servizi',
       icon: 'pi pi-server',
