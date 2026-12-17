@@ -89,7 +89,7 @@ public class patient {
     private String indirizzo_via;
     
     @Size(max = 20)
-    @Column(name = "comune", length = 20)
+    @Column(name = "indirizzo_civico", length = 20)
     @Schema(description = "numero civico del paziente da gestire")
     private String indirizzo_civico;
     

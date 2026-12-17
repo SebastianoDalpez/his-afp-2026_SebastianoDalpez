@@ -8,7 +8,9 @@ public class patientService {
     /**
      * Inizializzazione del Service 
      */
-    
+    private final patientRepository repo;
+    private final patientMapper mapper;
+
     public patientService(patientRepository repo, patientMapper mapper){
         this.repo = repo;
         this.mapper = mapper;

@@ -1,9 +1,15 @@
-import { Component } from '@angular/core';
+import { inject, Service } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { ApiResponse } from '../../core/generics/ApiResponse.model';
+import { IStatoServiziSio } from './stato-servizi-sio.models';
 
-@Component({
-  imports: [],
-  selector: 'sio-stato-servizi-sio',
-  styleUrl: './stato-servizi-sio.css',
-  templateUrl: './stato-servizi-sio.html',
-})
-export class StatoServiziSio {}
+@Service()
+export class StatoServiziSio {
+    
+    private http = inject(HttpClient)
+
+
+    public getSioHealth(){
+        this.http.get<ApiResponse<IStatoServiziSio>>(`http://localhost:8080/actuator/health`)
+    }
+}
